@@ -5,7 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="ICMS 2027 - International Conference on Microbiological Sciences, Dr. Rammanohar Lohia Avadh University, Ayodhya.">
   <title>Home | ICMS 2027</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">\n
+  <style>
+    .icms-funding-logo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 32px;
+      align-items: center;
+      max-width: 1000px;
+      margin: 32px auto 0;
+    }
+    .icms-funding-logo-item {
+      min-width: 0;
+      min-height: 190px;
+      padding: 22px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      text-align: center;
+      background: #fff;
+      border: 1px solid rgba(20, 55, 85, .12);
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(20, 55, 85, .06);
+    }
+    .icms-funding-logo-item img {
+      display: block;
+      width: 100%;
+      max-width: 220px;
+      height: 118px;
+      object-fit: contain;
+    }
+    .icms-funding-logo-item span {
+      color: #243b53;
+      font-size: .92rem;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    @media (max-width: 700px) {
+      .icms-funding-logo-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        max-width: 420px;
+      }
+      .icms-funding-logo-item { min-height: 165px; }
+    }
+  </style>
+
 </head>
 <body class="home-page">
 <header class="site-header icms-banner-site-header">
@@ -436,20 +483,26 @@
 
 
 
-<section class="section icms-partners-section" id="conference-partners">
+<section class="section icms-partners-section" id="funding-agencies">
   <div class="container">
     <div class="icms-bottom-heading">
-      <p class="section-label">COLLABORATION &amp; SUPPORT</p>
-      <h2>Conference Partners</h2>
-      <p class="home-section-intro">Partner and supporting organisation logos will appear here as confirmations are received.</p>
+      <p class="section-label">FUNDING &amp; SUPPORT</p>
+      <h2>Funding Agencies</h2>
+      <p class="home-section-intro">We gratefully acknowledge the support of our funding agencies.</p>
     </div>
-    <div class="icms-partner-grid">
-      <div class="icms-partner-placeholder"><span>01</span><div class="icms-partner-logo-mark">LOGO</div><strong>Partner Logo</strong><small>Placeholder</small></div>
-      <div class="icms-partner-placeholder"><span>02</span><div class="icms-partner-logo-mark">LOGO</div><strong>Partner Logo</strong><small>Placeholder</small></div>
-      <div class="icms-partner-placeholder"><span>03</span><div class="icms-partner-logo-mark">LOGO</div><strong>Partner Logo</strong><small>Placeholder</small></div>
-      <div class="icms-partner-placeholder"><span>04</span><div class="icms-partner-logo-mark">LOGO</div><strong>Partner Logo</strong><small>Placeholder</small></div>
-      <div class="icms-partner-placeholder"><span>05</span><div class="icms-partner-logo-mark">LOGO</div><strong>Partner Logo</strong><small>Placeholder</small></div>
-      <div class="icms-partner-placeholder"><span>06</span><div class="icms-partner-logo-mark">LOGO</div><strong>Partner Logo</strong><small>Placeholder</small></div>
+    <div class="icms-funding-logo-grid">
+      <div class="icms-funding-logo-item">
+        <img src="images/funding-agencies/dbt-logo.jpg" alt="Department of Biotechnology, Government of India (DBT)">
+        <span>Department of Biotechnology (DBT)</span>
+      </div>
+      <div class="icms-funding-logo-item">
+        <img src="images/funding-agencies/anrf-logo.webp" alt="Anusandhan National Research Foundation (ANRF)">
+        <span>Anusandhan National Research Foundation (ANRF)</span>
+      </div>
+      <div class="icms-funding-logo-item">
+        <img src="images/funding-agencies/pmusha-logo.png" alt="Pradhan Mantri Uchchatar Shiksha Abhiyan (PM-USHA)">
+        <span>Pradhan Mantri Uchchatar Shiksha Abhiyan (PM-USHA)</span>
+      </div>
     </div>
   </div>
 </section>
